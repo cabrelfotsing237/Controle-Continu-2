@@ -109,6 +109,7 @@ h1, h2, h3 { font-family: 'Segoe UI', sans-serif; }
 .form-field input::placeholder, .question-field input::placeholder { color: #9ba1ae; }
 .form-field input:focus, .form-field select:focus, .question-field input:focus { outline: 2px solid #8098e0; outline-offset: 1px; }
 .form-submit { width: 100%; margin-top: 3px; }
+.form-confirmation { margin: 0; padding: 12px; border-radius: 6px; color: #174b35; background: #e6f7ed; font-size: 12px; line-height: 1.6; }
 
 .practical-section { display: grid; gap: 18px; padding-block: 26px 55px; border-top: 1px solid var(--line); }
 .practical-heading { display: flex; align-items: center; gap: 13px; }
