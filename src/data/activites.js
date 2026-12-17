@@ -53,7 +53,7 @@ export const activites = [
     id: 6,
     titre: 'Entreprendre dans le numérique',
     type: 'Table ronde',
-    jour: 1,
+    jour: 2,
     creneau: '14 h 00',
     salle: 'Salle des actes',
     places: 60,

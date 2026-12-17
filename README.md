@@ -65,6 +65,6 @@ La coquille `Coférence` de l'annexe a également été normalisée en `Confére
 - Compte à rebours calculé en JavaScript à partir de la date courante.
 - Indicateurs calculés à partir des activités de l'annexe : 6 activités, 385 places, 54 places restantes, 2 activités complètes et 86 % de remplissage.
 - Activité à la une choisie par le nombre d'inscrits : « L'IA dans nos métiers » (120 inscrits, complet).
-- Tableau HTML avec deux jours et trois créneaux par jour. Le créneau de 14 h du premier jour accueille les deux activités indiquées dans l'annexe.
+- Tableau HTML avec deux jours et trois créneaux par jour. « Entreprendre dans le numérique » est programmée le deuxième jour à 14 h.
 - Formulaire de démonstration sans envoi ni traitement de données.
 - Mise en page mobile-first, avec adaptations pour téléphone et grand écran.
